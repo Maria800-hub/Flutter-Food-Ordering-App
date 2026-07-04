@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "59339341798",
+    "project_id": "food-app-19588",
+    "storage_bucket": "food-app-19588.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:59339341798:android:02f04b8277ba63e589e027",
+        "android_client_info": {
+          "package_name": "com.foodrush.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTXoynn13PZ9oEvMoDeiznN23UXXy-M7Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
